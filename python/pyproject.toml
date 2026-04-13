@@ -67,7 +67,7 @@ dev = [
   "ruff==0.12.12", # Pinned to 0.12.12 for import sorting stability
 ]
 test = [
-  "pytest>=7.4.4,<8.0.0",
+  "pytest>=9.0.3,<10.0.0",
   "pytest-asyncio==0.21.1",
   "pytest-benchmark==5.0.1", # Pinned to 5.0.1 due pytest 8.x requirement
   "pytest-cov==6.3.0", # Pinned to 6.3.0 due pytest 8.x requirement
