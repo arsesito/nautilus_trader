@@ -132,7 +132,7 @@ version = "0.17.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "msgspec", version = "0.19.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.14' or sys_platform == 'win32'" },
-    { name = "msgspec", version = "0.19.1.dev22+g0c764a6ed.d20251115", source = { git = "https://github.com/jcrist/msgspec.git?rev=0c764a6ed7c641918e66963b9a41367d288a8abe#0c764a6ed7c641918e66963b9a41367d288a8abe" }, marker = "python_full_version >= '3.14' and sys_platform != 'win32'" },
+    { name = "msgspec", version = "0.19.1.dev22+g0c764a6ed.d20260421", source = { git = "https://github.com/jcrist/msgspec.git?rev=0c764a6ed7c641918e66963b9a41367d288a8abe#0c764a6ed7c641918e66963b9a41367d288a8abe" }, marker = "python_full_version >= '3.14' and sys_platform != 'win32'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/f2/ed/399b3605bf030b15038b4edc90ee2ea81ce81b743d6fd7faa05421b9e417/betfair_parser-0.17.4.tar.gz", hash = "sha256:a979b4152129afa80b4fad5eb2d71b22f9aeef1519cb58d0348685d04ad27ec3", size = 55923, upload-time = "2025-11-04T07:25:53.234Z" }
 wheels = [
@@ -1248,7 +1248,7 @@ wheels = [
 
 [[package]]
 name = "msgspec"
-version = "0.19.1.dev22+g0c764a6ed.d20251115"
+version = "0.19.1.dev22+g0c764a6ed.d20260421"
 source = { git = "https://github.com/jcrist/msgspec.git?rev=0c764a6ed7c641918e66963b9a41367d288a8abe#0c764a6ed7c641918e66963b9a41367d288a8abe" }
 resolution-markers = [
     "python_full_version >= '3.14' and sys_platform != 'win32'",
@@ -1437,7 +1437,7 @@ dependencies = [
     { name = "click" },
     { name = "fsspec" },
     { name = "msgspec", version = "0.19.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.14' or sys_platform == 'win32'" },
-    { name = "msgspec", version = "0.19.1.dev22+g0c764a6ed.d20251115", source = { git = "https://github.com/jcrist/msgspec.git?rev=0c764a6ed7c641918e66963b9a41367d288a8abe#0c764a6ed7c641918e66963b9a41367d288a8abe" }, marker = "python_full_version >= '3.14' and sys_platform != 'win32'" },
+    { name = "msgspec", version = "0.19.1.dev22+g0c764a6ed.d20260421", source = { git = "https://github.com/jcrist/msgspec.git?rev=0c764a6ed7c641918e66963b9a41367d288a8abe#0c764a6ed7c641918e66963b9a41367d288a8abe" }, marker = "python_full_version >= '3.14' and sys_platform != 'win32'" },
     { name = "numpy" },
     { name = "pandas" },
     { name = "portion" },
@@ -2396,11 +2396,11 @@ wheels = [
 
 [[package]]
 name = "python-dotenv"
-version = "1.2.1"
+version = "1.2.2"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/f0/26/19cadc79a718c5edbec86fd4919a6b6d3f681039a2f6d66d14be94e75fb9/python_dotenv-1.2.1.tar.gz", hash = "sha256:42667e897e16ab0d66954af0e60a9caa94f0fd4ecf3aaf6d2d260eec1aa36ad6", size = 44221, upload-time = "2025-10-26T15:12:10.434Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/82/ed/0301aeeac3e5353ef3d94b6ec08bbcabd04a72018415dcb29e588514bba8/python_dotenv-1.2.2.tar.gz", hash = "sha256:2c371a91fbd7ba082c2c1dc1f8bf89ca22564a087c2c287cd9b662adde799cf3", size = 50135, upload-time = "2026-03-01T16:00:26.196Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/14/1b/a298b06749107c305e1fe0f814c6c74aea7b2f1e10989cb30f544a1b3253/python_dotenv-1.2.1-py3-none-any.whl", hash = "sha256:b81ee9561e9ca4004139c6cbba3a238c32b03e4894671e181b671e8cb8425d61", size = 21230, upload-time = "2025-10-26T15:12:09.109Z" },
+    { url = "https://files.pythonhosted.org/packages/0b/d7/1959b9648791274998a9c3526f6d0ec8fd2233e4d4acce81bbae76b44b2a/python_dotenv-1.2.2-py3-none-any.whl", hash = "sha256:1d8214789a24de455a8b8bd8ae6fe3c6b69a5e3d64aa8a8e5d68e694bbcb285a", size = 22101, upload-time = "2026-03-01T16:00:25.09Z" },
 ]
 
 [[package]]
